@@ -1,0 +1,7 @@
+{
+  "name": "Grok Gestão",
+  "description": "ERP All-in-one moderno para empresas em Angola, com inteligência artificial e suporte multi-moeda.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
